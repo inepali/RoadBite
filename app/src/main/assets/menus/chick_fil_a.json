@@ -1,0 +1,65 @@
+[
+    {
+        "id": "cfa_chicken_sandwich",
+        "name": "Chick-fil-A Chicken Sandwich",
+        "type": "entree",
+        "price": 5.29,
+        "keywords": [
+            "chicken sandwich",
+            "original sandwich",
+            "number one"
+        ]
+    },
+    {
+        "id": "cfa_spicy_sandwich",
+        "name": "Spicy Chicken Sandwich",
+        "type": "entree",
+        "price": 5.69,
+        "keywords": [
+            "spicy sandwich",
+            "spicy chicken",
+            "number two"
+        ]
+    },
+    {
+        "id": "cfa_nuggets_8",
+        "name": "Chick-fil-A Nuggets (8ct)",
+        "type": "entree",
+        "price": 5.19,
+        "keywords": [
+            "nuggets",
+            "chicken nuggets",
+            "8 piece"
+        ]
+    },
+    {
+        "id": "cfa_waffle_fries_m",
+        "name": "Waffle Potato Fries (Medium)",
+        "type": "side",
+        "price": 2.69,
+        "keywords": [
+            "fries",
+            "waffle fries"
+        ]
+    },
+    {
+        "id": "cfa_coke_m",
+        "name": "Coca-Cola (Medium)",
+        "type": "drink",
+        "price": 2.29,
+        "keywords": [
+            "coke",
+            "coca cola",
+            "soda"
+        ]
+    },
+    {
+        "id": "cfa_lemonade_m",
+        "name": "Chick-fil-A Lemonade (Medium)",
+        "type": "drink",
+        "price": 2.69,
+        "keywords": [
+            "lemonade"
+        ]
+    }
+]
